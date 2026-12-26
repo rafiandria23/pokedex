@@ -6281,9 +6281,9 @@ supports-preserve-symlinks-flag@^1.0.0:
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
 sweetalert2@^11.0.0:
-  version "11.26.33"
-  resolved "https://registry.yarnpkg.com/sweetalert2/-/sweetalert2-11.26.33.tgz#33bd34284a4aaf4af8231180679228df4006bc36"
-  integrity sha512-Xsj5wRQMfdf4vdWq4aMdLM4nvpdX3re47U4FTW2zqp+KWAwE6NZ0azCynmUmncxXz4dYDmidWf0SdwJ86OU72g==
+  version "11.26.34"
+  resolved "https://registry.yarnpkg.com/sweetalert2/-/sweetalert2-11.26.34.tgz#1cdf2e8621d3a11c0ff1ea2a6704b881228f6e35"
+  integrity sha512-mpzFiKOZiiXmdhiaHJcZD8RWZSIQ1PX7V+l4zbNEvJnJ472a0jAR27CNALUHsrfhH+bzyNriV7kAY6g5YLBZKw==
 
 symbol-observable@^1.0.2:
   version "1.2.0"
